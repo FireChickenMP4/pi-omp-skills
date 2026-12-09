@@ -1,6 +1,6 @@
 ---
 name: pi-system-prompts
-description: Author the prompts a pi agent reads: system prompts, extension prompt contributions, prompt templates, and small/fast-model prompts. Covers pi's structured prompt sections, RFC 2119 vocabulary, density, and positioning. Use ONLY when writing or editing a prompt the model reads (SYSTEM.md, --system-prompt, --append-system-prompt, extension systemPromptOptions, AGENTS.md instructions, prompt templates, classifier or title-generation prompts). NEVER use for ordinary business code, bug fixing, refactoring, or tests. 仅在编写/优化 Agent 提示词时触发；日常写代码、修 Bug、跑测试不触发。
+description: Author the prompts a pi agent reads — system prompts, extension prompt contributions, prompt templates, and small/fast-model prompts. Covers pi's structured prompt sections, RFC 2119 vocabulary, density, and positioning. Use ONLY when writing or editing a prompt the model reads (SYSTEM.md, --system-prompt, --append-system-prompt, extension systemPromptOptions, AGENTS.md instructions, prompt templates, classifier or title-generation prompts). NEVER use for ordinary business code, bug fixing, refactoring, or tests. 仅在编写/优化 Agent 提示词时触发；日常写代码、修 Bug、跑测试不触发。
 ---
 
 # pi System Prompts

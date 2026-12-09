@@ -49,7 +49,7 @@ A skill is a directory containing `SKILL.md` with YAML frontmatter:
 |Field|Required|Notes|
 |---|---|---|
 |`name`|No|Falls back to the directory name. Lowercase letters, digits, hyphens; ≤64 chars; no leading, trailing, or doubled hyphens.|
-|`description`|Yes|Routing text shown to the model; ≤1024 chars. A skill without one is not loaded.|
+|`description`|Yes|Routing text shown to the model; ≤1024 chars. A skill without one is not loaded. Keep it a single plain YAML scalar: an unquoted `: ` inside the value parses as a nested mapping and the whole frontmatter fails, which silently drops the skill.|
 |`license`|No|License name or bundled file.|
 |`compatibility`|No|Environment requirements.|
 |`metadata`|No|Additional key-value pairs.|
