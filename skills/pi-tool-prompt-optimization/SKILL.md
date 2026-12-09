@@ -13,7 +13,9 @@ Prompt/schema overlap: content reconstructible from `(name, JSON schema, blank o
 
 ```ts
 // dump-tools.ts — pi -p --extension ./dump-tools.ts "noop"
-import { writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
 export default function (pi: ExtensionAPI) {
@@ -29,12 +31,17 @@ export default function (pi: ExtensionAPI) {
 				source: tool.sourceInfo.source,
 			};
 		});
-		writeFileSync("tools.json", JSON.stringify(tools, null, 2), "utf8");
+		// Absolute output path: a relative one lands in the cwd and shows up in git status.
+		const outDir = join(homedir(), "pi-probe");
+		mkdirSync(outDir, { recursive: true });
+		writeFileSync(join(outDir, "tools.json"), JSON.stringify(tools, null, 2), "utf8");
 	});
 }
 ```
 
-Run it with the same extension set the real session uses, then pick the target out of `tools.json`. Check `required` and `additionalProperties: false` survive in that dump — a looser schema than production makes usage look more permissive than it is.
+Writes `~/pi-probe/tools.json`. Keep the destination absolute and outside any repository — a relative `tools.json` lands in whatever directory pi was started from and pollutes `git status` of the project you are auditing. Delete the probe directory when the session is done.
+
+Run it with the same extension set the real session uses, then pick the target out of `~/pi-probe/tools.json`. Check `required` and `additionalProperties: false` survive in that dump — a looser schema than production makes usage look more permissive than it is.
 
 **Template:** the actual structure with bodies blanked — one-line summary, then each section heading containing `...`.
 

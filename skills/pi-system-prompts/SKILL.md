@@ -91,6 +91,8 @@ Tactical bullets: 5–12 words. Longer ONLY for multi-part contracts where every
 
 AVOID compressing factual reference (operator definitions, return formats, schema), worked examples, or the first use of a non-obvious term.
 
+In the examples above, `MUST`/`NEVER`/`AVOID` are RFC keywords — absolute obligations about tool behavior, not typographic emphasis. Bold marks the rule name so a scanning reader can find it; it never marks stress. A doc where `NEVER` reads as emphasis has stopped being a normative contract.
+
 ## Voice
 
 Direct, imperative, second person: "You MUST/NEVER/SHOULD." No hedging, apology, ceremony, closing summaries, or time estimates.
