@@ -26,7 +26,13 @@ docs/
 
 ## Install
 
-Copy the skill directories into your user skills directory:
+Install as a package, the shortest path:
+
+```fish
+pi install npm:pi-omp-skills
+```
+
+Installed this way the skills are read from the package directory under Pi's npm folder, so editing them means editing the installed copy. Copy or link them instead when you intend to change the prose:
 
 ```fish
 cp -r ~/Projects/pi-omp-skills/skills/* ~/.pi/agent/skills/

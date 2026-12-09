@@ -1,0 +1,36 @@
+{
+  "name": "pi-omp-skills",
+  "version": "0.1.3",
+  "description": "Curated meta-skills for pi coding agent: system prompt authoring, tool prompt optimization, and semantic compression",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-skills",
+    "coding-agent",
+    "prompt-engineering"
+  ],
+  "license": "MIT",
+  "author": "FireChickenMP4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FireChickenMP4/pi-omp-skills.git"
+  },
+  "homepage": "https://github.com/FireChickenMP4/pi-omp-skills#readme",
+  "bugs": {
+    "url": "https://github.com/FireChickenMP4/pi-omp-skills/issues"
+  },
+  "files": [
+    "skills/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
