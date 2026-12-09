@@ -66,4 +66,15 @@ Supporting files are resolved relative to the skill directory; pi advertises onl
 
 ## Attribution
 
-Adapted from the meta-skill set published in `oh-my-pi-slim` (`.omp/skills/`), rewritten for pi's skill loader, prompt sections, and tool API.
+The methodology and a large part of the prose come from the meta-skill set published by the **oh-my-pi** project, adapted here for pi 1.8.0.
+
+- Upstream: <https://github.com/can1357/oh-my-pi>
+- Source files: `.omp/skills/semantic-compression/SKILL.md`, `.omp/skills/system-prompts/SKILL.md`, `.omp/skills/system-prompts/small-models.md`, `.omp/skills/tool-prompt-optimization/SKILL.md`
+- Rewritten for pi: every upstream-specific command, path, built-in tool name, and package-manager step was removed and replaced with pi 1.8.0 equivalents — `SYSTEM.md`, `--system-prompt`, `--append-system-prompt`, extension `systemPromptOptions`/`promptSnippet`/`promptGuidelines`, and `pi --mode json`.
+- Restructured: `system-prompts` and `small-models` were merged into one skill with a reference file; the probe workflow became a documented `pi --mode json` + Node stream pass instead of a library call into the upstream agent; every trigger was narrowed to prompt, tool-definition, and compression work.
+
+Upstream copyright stays with its authors. This repository is not affiliated with or endorsed by the oh-my-pi or pi projects.
+
+## License
+
+MIT — see [LICENSE](LICENSE). The upstream copyright notices are preserved, and the MIT terms carry over to the adapted text in this repository.
